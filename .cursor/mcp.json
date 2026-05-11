@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wps-office": {
+      "command": "node",
+      "args": ["/workspace/wps-skills/wps-office-mcp/dist/index.js"]
+    }
+  }
+}
